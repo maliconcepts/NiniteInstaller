@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="NiniteInstaller" width="180">
+</p>
+
 # NiniteInstaller
 
 **Select. Install. Done.**
@@ -32,6 +36,30 @@ Originally developed for my personal needs, I am happy to share it with the comm
 - Automatic cleanup of temporary installation files.
 - Portable executable.
 - No advertisements or mandatory payments.
+
+
+## Screenshots
+
+### Main interface
+
+![Main interface](screenshot-main.png)
+
+### Profile management
+
+![My profiles](screenshot-profiles.png)
+
+### Profile editor
+
+![Profile editor](screenshot-edit-profile.png)
+
+### Installation
+
+![Installation](screenshot-installation.png)
+
+### About
+
+![About NiniteInstaller](screenshot-about.png)
+
 
 ## Download
 
